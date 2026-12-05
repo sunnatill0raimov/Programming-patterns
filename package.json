@@ -18,7 +18,8 @@
     "facade": "tsx structural/facade/task-1/Main.ts",
     "flyweight": "tsx structural/flyweight/main.ts",
     "proxy": "tsx structural/proxy/BankApp.ts",
-    "decorator": "tsx structural/decorator/Order.ts"
+    "decorator": "tsx structural/decorator/Order.ts",
+    "chain": "tsx behavioral/chain-of-responsibility/SupportService.ts"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
