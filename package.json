@@ -19,7 +19,10 @@
     "flyweight": "tsx structural/flyweight/main.ts",
     "proxy": "tsx structural/proxy/BankApp.ts",
     "decorator": "tsx structural/decorator/Order.ts",
-    "chain": "tsx behavioral/chain-of-responsibility/SupportService.ts"
+    "chain": "tsx behavioral/chain-of-responsibility/SupportService.ts",
+    "command": "tsx behavioral/command/Main.ts",
+    "interpreter": "tsx behavioral/interpreter/ChatFilter.ts",
+    "iterator": "tsx behavioral/iterator/PlaylistRunner.ts"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
